@@ -23,6 +23,17 @@ operational data out of commits.
 
 ## Autonomous work and hard boundaries
 
+**Production scope is not test scope.** Define the agreed end-state operating
+scope, including future eligible entities. Build for that scope; limit test
+and initial processing workloads rather than narrowing the architecture.
+Do not introduce permanent pilot allowlists, per-entity manual provisioning
+or recurring founder intervention unless explicitly necessary and approved.
+Preserve tenant isolation, source rights, integrity, publication controls,
+spend limits and actual release authority. Existing independent review must
+check intended-scope support and ordinary onboarding without recurring founder
+action. A partial slice remains partial; a bounded smoke does not prove full
+live acceptance. Add no separate approval gate.
+
 - On an authorized bounded task, either lane may investigate, edit, test, repair,
   commit, push a task branch and create/update a **draft PR** without repeated
   approval. Preserve unrelated work; do not expand into cleanup or other repos.
